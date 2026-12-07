@@ -1,13 +1,4 @@
 # gal1ce
-> 17, Turkey. self-taught.
->
-> backend and systems. i like the layer underneath the one everybody uses.
-
----
-
-<img src="github-metrics.svg" />
-
----
 
 ## Things i've built
 
